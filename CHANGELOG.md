@@ -1,3 +1,17 @@
+# [5.0.0](https://github.com/InnerOpen/marvin-cli/compare/v4.1.0...v5.0.0) (2026-12-15)
+
+
+### Code Refactoring
+
+* drop the legacy Forms management commands ([87ad63e](https://github.com/InnerOpen/marvin-cli/commit/87ad63e97f5017f3b0b407341e87291b8490f1d7))
+
+
+### BREAKING CHANGES
+
+* `platform forms list`, `get`, `create`, `update`, `delete`
+and `submissions` are removed. `platform forms get-published` and `submit`
+stay.
+
 # [4.1.0](https://github.com/InnerOpen/marvin-cli/compare/v4.0.0...v4.1.0) (2026-11-13)
 
 
