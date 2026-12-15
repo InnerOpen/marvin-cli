@@ -25,7 +25,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -3766,7 +3766,6 @@ works in 3.x with a warning on stderr and is removed in 4.0.</p>
 by default. Use <code>--page &lt;n&gt;</code> and <code>--per-page &lt;n&gt;</code> to pick a page, or <code>--all</code> to fetch every page:</p>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>marvin<span class="w"> </span>platform<span class="w"> </span>webhooks<span class="w"> </span>list<span class="w"> </span>--all<span class="w"> </span>--json<span class="w"> </span><span class="p">|</span><span class="w"> </span>jq<span class="w"> </span>length
 </span></code></pre></div>
-<p><code>platform forms submissions &lt;form-id&gt;</code> takes <code>--limit</code> (default 100) and <code>--offset</code> (default 0).</p>
 <h2 id="secrets-without-shell-history">Secrets without shell history<a class="headerlink" href="#secrets-without-shell-history" title="Permanent link">&para;</a></h2>
 <p><code>platform secrets create</code> and <code>update</code> read the value from stdin with <code>--value-stdin</code>, or prompt
 for it (hidden) when run in a terminal. <code>--value &lt;value&gt;</code> still works but warns, because the value
