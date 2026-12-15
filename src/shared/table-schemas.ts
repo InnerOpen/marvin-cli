@@ -11,8 +11,6 @@ import type {
   EventLogSummary,
   PlatformEntryType,
   PlatformAPIClient,
-  PlatformForm,
-  PlatformFormSubmission,
   PlatformWorkspaceMember,
   EmailTemplateSummary,
   TaskTypeInfo,
@@ -344,25 +342,6 @@ export const TABLE_SCHEMAS = {
         ? new Date((m as any).joinedAt).toISOString().split('T')[0]
         : '',
   } satisfies ColumnSpec<PlatformWorkspaceMember>,
-
-  // ---- Forms ----
-  'forms.list': {
-    ID: (form: PlatformForm) => form.id || '',
-    Slug: (form: PlatformForm) => form.slug || '',
-    Name: (form: PlatformForm) => form.name || '',
-    Status: (form: PlatformForm) => form.status || '',
-    Submissions: (form: PlatformForm) => form.submissionsCount?.toString() ?? '0',
-    Created: (form: PlatformForm) =>
-      form.createdAt ? new Date(form.createdAt).toLocaleDateString() : '',
-  } satisfies ColumnSpec<PlatformForm>,
-
-  'forms.submissions': {
-    ID: (sub: PlatformFormSubmission) => sub.id || '',
-    Status: (sub: PlatformFormSubmission) => sub.status || '',
-    'Submitted At': (sub: PlatformFormSubmission) =>
-      sub.submittedAt ? new Date(sub.submittedAt).toLocaleString() : '',
-    IP: (sub: PlatformFormSubmission) => sub.ipAddress || '',
-  } satisfies ColumnSpec<PlatformFormSubmission>,
 
   // ---- API Clients (mixed: strings + function for Description/Created) ----
   'api-clients.list': {

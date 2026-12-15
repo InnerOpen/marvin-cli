@@ -100,7 +100,7 @@ Full CRUD for workspace content and configuration. Uses a user token (`MARVIN_US
 | `assets` | Manage assets | [Platform Assets](platform-assets.md) |
 | `entry-types` | Manage entry types | [Entry Types](entry-types.md) |
 | `tags` | The shared tag vocabulary | [Tags](tags.md) |
-| `forms` | Form definitions and submissions | [Forms](forms.md) |
+| `forms` | Public form definition and submit | [Forms](forms.md) |
 | `webhooks` | Outgoing webhooks | [Webhooks](webhooks.md) |
 | `incoming-webhooks` | URLs outside services POST to, to trigger workflows | [Incoming Webhooks](incoming-webhooks.md) |
 | `workflows` | Triggers, conditions, actions and runs | [Workflows](workflows.md) |

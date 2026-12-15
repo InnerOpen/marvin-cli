@@ -73,13 +73,9 @@ export const REQUIRED_ROLES: Readonly<Record<string, RequiredRole | null>> = {
   "platform entry-types create": "ADMIN",
   "platform entry-types update": "ADMIN",
   "platform entry-types delete": "ADMIN",
-  "platform forms create": "ADMIN",
-  "platform forms update": "ADMIN",
-  "platform forms delete": "ADMIN",
 
   // Content: EDITOR to change
   "platform site": "EDITOR",
-  "platform forms submissions": "EDITOR",
   "platform collections create": "EDITOR",
   "platform collections update": "EDITOR",
   "platform collections delete": "EDITOR",

@@ -95,7 +95,7 @@ This needs the ADMIN role in workspace 'acme'.
 
 **Causes:**
 - Your role in the workspace is below what the command needs (settings commands need ADMIN,
-  content changes EDITOR, entry types and forms ADMIN; see [Workspace roles](authentication.md#workspace-roles))
+  content changes EDITOR, entry types ADMIN; see [Workspace roles](authentication.md#workspace-roles))
 - You're in a different workspace than you meant
 - `marvin admin` commands need the SUPER_ADMIN platform role
 

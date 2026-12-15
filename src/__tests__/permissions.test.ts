@@ -68,7 +68,6 @@ const forbidden = () => new MarvinAuthError('Authentication failed: Forbidden', 
 describe('requiredRoleFor', () => {
   it.each([
     ['platform entry-types create', 'ADMIN'],
-    ['platform forms delete', 'ADMIN'],
     ['platform webhooks list', 'ADMIN'],
     ['platform variables create', 'ADMIN'],
     ['platform scheduled-tasks run', 'ADMIN'],

@@ -121,9 +121,6 @@ const UNIVERSAL_FIXTURE: Record<string, unknown> = {
   executed_at: '2024-01-01T00:00:00Z',
   next_run_at: '2024-01-01T00:00:00Z',
 
-  // Forms
-  submissionsCount: 5,
-
   // Entry types — rendering/capabilities JSON (nullable in practice; set non-null here
   // so that column accessors that do `et.renderingJson?.renderer || ""` return a real value
   // and the drift detector can tell apart "correct field" from "wrong field name → undefined → ''".)

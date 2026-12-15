@@ -1,5 +1,16 @@
 # Migration Guide
 
+## 5.0.0
+
+Marvin retired its Forms system: a form is a submittable entry type now.
+
+### `platform forms list`, `get`, `create`, `update`, `delete` and `submissions` are removed
+
+Create and edit a form with `marvin platform entry-types`, and read what was submitted as entries of
+that type. Submissions stored by the old system stay in the server's database; no command reads them.
+
+`platform forms get-published` and `submit` are unchanged.
+
 ## 4.0.0
 
 4.0.0 moves to `@inneropen/marvin-sdk` 6 and follows the Publishing API, which no longer has asset

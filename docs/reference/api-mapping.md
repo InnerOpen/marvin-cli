@@ -256,12 +256,6 @@ resource routes: entries carry their assets and resources inline.
 
 | Command | HTTP Method | Endpoint |
 |---------|-------------|----------|
-| `marvin platform forms list` | `GET` | `/api/platform/forms` |
-| `marvin platform forms get <id>` | `GET` | `/api/platform/forms/{id}` |
-| `marvin platform forms create` | `POST` | `/api/platform/forms` |
-| `marvin platform forms update <id>` | `PATCH` | `/api/platform/forms/{id}` |
-| `marvin platform forms delete <id>` | `DELETE` | `/api/platform/forms/{id}` |
-| `marvin platform forms submissions <formId>` | `GET` | `/api/platform/forms/{formId}/submissions?limit=100&offset=0` |
 | `marvin platform forms get-published <slug>` | `GET` | `/api/self/workspaces/current` |
 | `marvin platform forms submit <slug>` | `GET` | `/api/self/workspaces/current` |
 

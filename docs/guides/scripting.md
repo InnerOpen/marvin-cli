@@ -113,8 +113,6 @@ by default. Use `--page <n>` and `--per-page <n>` to pick a page, or `--all` to 
 marvin platform webhooks list --all --json | jq length
 ```
 
-`platform forms submissions <form-id>` takes `--limit` (default 100) and `--offset` (default 0).
-
 ## Secrets without shell history
 
 `platform secrets create` and `update` read the value from stdin with `--value-stdin`, or prompt

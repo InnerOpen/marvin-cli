@@ -36,7 +36,7 @@ Complete MkDocs documentation structure created for the marvin-cli project.
 - entry-types.md - Entry type schemas
 - email-templates.md - Email templates
 - webhooks.md - Webhook configuration
-- forms.md - Form management
+- forms.md - Public form definition and submit
 - api-clients.md - API client tokens
 - event-log.md - Event logs and audit trail
 - scheduled-tasks.md - Scheduled tasks
