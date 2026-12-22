@@ -154,6 +154,7 @@
   "GET /api/groups/app-users/overview",
   "GET /api/groups/app-users/people",
   "GET /api/groups/app-users/settings",
+  "GET /api/groups/app-users/summary",
   "GET /api/groups/app-users/usage",
   "GET /api/groups/app-users/usage.csv",
   "GET /api/groups/audit-settings",
