@@ -115,6 +115,7 @@
   "GET /api/app-users/{workspace_slug}/my/files",
   "GET /api/app-users/{workspace_slug}/my/files/{file_id}",
   "GET /api/app-users/{workspace_slug}/my/privacy",
+  "GET /api/app-users/{workspace_slug}/my/types",
   "GET /api/app-users/{workspace_slug}/my/records",
   "GET /api/app-users/{workspace_slug}/my/records/{record_id}",
   "GET /api/app-users/{workspace_slug}/my/{route}",

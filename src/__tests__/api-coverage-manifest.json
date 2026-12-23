@@ -17,6 +17,7 @@
     "GET /api/app-users/{workspace_slug}/my/privacy": "Site sign-in for a workspace's website visitors (marvin site users): called by the site's own server with its API client and the person's X-App-Session, not an operator task",
     "GET /api/app-users/{workspace_slug}/my/records": "Site sign-in for a workspace's website visitors (marvin site users): called by the site's own server with its API client and the person's X-App-Session, not an operator task",
     "GET /api/app-users/{workspace_slug}/my/records/{record_id}": "Site sign-in for a workspace's website visitors (marvin site users): called by the site's own server with its API client and the person's X-App-Session, not an operator task",
+    "GET /api/app-users/{workspace_slug}/my/types": "Site sign-in for a workspace's website visitors (marvin site users): called by the site's own server with its API client and the person's X-App-Session, not an operator task",
     "GET /api/app-users/{workspace_slug}/my/{route}": "Site sign-in for a workspace's website visitors (marvin site users): called by the site's own server with its API client and the person's X-App-Session, not an operator task",
     "GET /api/app-users/{workspace_slug}/my/{route}/{record_id}": "Site sign-in for a workspace's website visitors (marvin site users): called by the site's own server with its API client and the person's X-App-Session, not an operator task",
     "GET /api/app/about": "UI metadata (/api/app/* is admin-frontend only)",
