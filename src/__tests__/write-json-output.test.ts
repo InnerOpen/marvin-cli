@@ -98,6 +98,7 @@ const OVERRIDES: Record<string, { positional?: string[]; options?: string[] }> =
   'platform variables update': { options: ['--value', 'v'] },
   'user profile update': { options: ['--name', 'New Name'] },
   'platform assets upload': { positional: [binFile] },
+  'platform packages update': { positional: [jsonFile] },
   'platform invites create': { options: ['--role', 'EDITOR'] },
   'platform api-clients create': { options: ['--name', 'Site'] },
   'platform api-clients update': { options: ['--name', 'Site'] },

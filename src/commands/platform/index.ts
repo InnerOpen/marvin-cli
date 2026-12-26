@@ -19,6 +19,7 @@ import { registerEmailEventSubscriptionCommands } from "./email-event-subscripti
 import { registerWorkflowCommands } from "./workflows.js";
 import { registerIntegrationCommands } from "./integrations.js";
 import { registerSiteCommands } from "./site.js";
+import { registerPackageCommands } from "./packages.js";
 import { registerDashboardCommand } from "./dashboard.js";
 import { registerBlueprintCommands } from "./blueprints.js";
 import { registerWorkerCommands } from "./workers.js";
@@ -58,6 +59,7 @@ export function createPlatformCommand(): Command {
   registerWorkflowCommands(platform);
   registerIntegrationCommands(platform);
   registerSiteCommands(platform);
+  registerPackageCommands(platform);
   registerDashboardCommand(platform);
   registerBlueprintCommands(platform);
   registerWorkerCommands(platform);
